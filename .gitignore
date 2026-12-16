@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Package metadata
+*.egg-info/
+
+# Virtual environments
+.venv/
+
+# Build artifacts
+build/
+dist/
+
+# Generated wallpapers
+*.png

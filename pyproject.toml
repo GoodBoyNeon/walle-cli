@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wall-e"
+version = "0.1.0"
+description = "A flow-field wallpaper generator script"
+requires-python = ">=3.10"
+dependencies = [
+    "Pillow",
+    "numpy",
+    "noise",
+]
+
+
+[project.scripts]
+walle = "main:main"
+
+[tool.setuptools]
+py-modules = ["main"]
