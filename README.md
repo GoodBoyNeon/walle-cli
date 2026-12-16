@@ -5,7 +5,7 @@ A flow-field wallpaper generator written in Python.
 ## Installation
 
 ```bash
-pip install walle
+pip install walle-cli
 ```
 
 ## Usage
