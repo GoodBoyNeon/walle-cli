@@ -7,6 +7,7 @@ name = "wall-e"
 version = "0.1.0"
 description = "A flow-field wallpaper generator script"
 requires-python = ">=3.10"
+readme = "README.md"
 dependencies = [
     "Pillow",
     "numpy",
@@ -19,3 +20,4 @@ walle = "main:main"
 
 [tool.setuptools]
 py-modules = ["main"]
+
