@@ -2,6 +2,8 @@
 
 A flow-field wallpaper generator written in Python.
 
+![WALL-E Preview](assets/example.png)
+
 ## Installation
 
 ```bash
