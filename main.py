@@ -12,9 +12,6 @@ def generate(seed, width, height, open):
     random.seed(seed)
     np.random.seed(seed)
 
-    width = 1920
-    height = 1080
-
     left_x = -width // 2
     right_x = width + width // 2
     top_y = -height // 2
